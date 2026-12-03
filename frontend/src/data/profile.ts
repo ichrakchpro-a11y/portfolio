@@ -29,7 +29,7 @@ export interface Profile {
   experience: Array<{ company: string; role: Localized; period: Localized; location: string; highlights?: Localized<string[]> }>;
   expertise: Array<{ title: Localized; description: Localized }>;
   education: Array<{ degree: Localized; school: string; period: string }>;
-  languages: Array<{ name: Localized; level: Localized; percent: number }>;
+  languages: Array<{ name: Localized; level: Localized }>;
   projects: Project[];
 }
 

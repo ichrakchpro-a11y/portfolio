@@ -28,15 +28,15 @@ const jetbrainsMono = JetBrains_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://ichrak-chahbani.vercel.app"),
-  title: "Ichrak Chahbani — Ingénieure en développement web Full-Stack",
+  title: "Ichrak Chahbani — Développeuse Full-Stack JavaScript / TypeScript",
   description:
-    "Portfolio d'Ichrak Chahbani, ingénieure en développement web Full-Stack basée à Djerba, Tunisie. React, Next.js, Node.js, NestJS.",
+    "Portfolio d'Ichrak Chahbani, développeuse Full-Stack JavaScript / TypeScript basée à Djerba, Tunisie. React, Next.js, Node.js, NestJS.",
   openGraph: {
     type: "website",
     locale: "fr_FR",
-    title: "Ichrak Chahbani — Ingénieure en développement web Full-Stack",
+    title: "Ichrak Chahbani — Développeuse Full-Stack JavaScript / TypeScript",
     description:
-      "Ingénieure en développement web Full-Stack basée à Djerba, Tunisie : React, Next.js, Node.js, NestJS, IA.",
+      "Développeuse Full-Stack JavaScript / TypeScript basée à Djerba, Tunisie : React, Next.js, Node.js, NestJS, IA.",
     images: ["/ichrak.jpg"],
   },
 };

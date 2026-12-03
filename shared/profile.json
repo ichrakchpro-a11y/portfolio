@@ -1,8 +1,8 @@
 {
   "name": "Ichrak Chahbani",
   "title": {
-    "fr": "Ingénieure en développement web Full-Stack | JavaScript / TypeScript · React · Next.js · NestJS · Node.js",
-    "en": "Full-Stack Web Engineer | JavaScript / TypeScript · React · Next.js · NestJS · Node.js"
+    "fr": "Développeuse Full-Stack JavaScript / TypeScript | React · Next.js · Node.js · NestJS",
+    "en": "Full-Stack JavaScript / TypeScript Developer | React · Next.js · Node.js · NestJS"
   },
   "location": {
     "fr": "Djerba, Tunisie",
@@ -16,8 +16,8 @@
     "en": "/cv/CV_Ichrak_Chahbani_EN.pdf"
   },
   "heroDescription": {
-    "fr": "Plus de 4 ans d’expérience dans le développement d’applications web, avec une expertise en React, Next.js, Node.js et NestJS. J’interviens de la conception à la mise en production, en transformant les besoins fonctionnels en solutions robustes, évolutives et maintenables.",
-    "en": "4+ years of experience building web applications, with expertise in React, Next.js, Node.js and NestJS. I work from design to production, turning functional requirements into robust, scalable and maintainable solutions."
+    "fr": "Développeuse Full-Stack JavaScript / TypeScript avec plus de 4 ans d’expérience, je conçois et développe des applications web modernes, de l’analyse des besoins à la mise en production.\n\nCurieuse et orientée solutions, j’aime relever des défis techniques, explorer de nouvelles technologies et exploiter le potentiel de l’intelligence artificielle pour améliorer les solutions que je développe.",
+    "en": "As a Full-Stack JavaScript / TypeScript developer with over 4 years of experience, I design and build modern web applications, from requirements analysis through to production deployment.\n\nCurious and solution-oriented, I enjoy taking on technical challenges, exploring new technologies, and leveraging the potential of artificial intelligence to improve the solutions I build."
   },
   "bio": {
     "fr": "J’adopte une approche orientée solution : comprendre les enjeux métier, analyser les problématiques et concevoir des solutions fiables, maintenables et adaptées aux besoins. J’exploite également l’IA comme un véritable levier de productivité et d’innovation, de l’exploration au prototypage et à l’automatisation, tout en gardant une maîtrise rigoureuse des choix techniques et de la qualité des résultats.",
@@ -119,8 +119,8 @@
         "en": "Full-Stack Web Developer"
       },
       "period": {
-        "fr": "Août 2022 — présent",
-        "en": "Aug 2022 — Present"
+        "fr": "Août 2022 — Novembre 2026",
+        "en": "Aug 2022 — Nov 2026"
       },
       "location": "Djerba",
       "highlights": {
@@ -208,8 +208,7 @@
       "level": {
         "fr": "Courant",
         "en": "Fluent"
-      },
-      "percent": 90
+      }
     },
     {
       "name": {
@@ -217,10 +216,9 @@
         "en": "English"
       },
       "level": {
-        "fr": "Intermédiaire",
-        "en": "Intermediate"
-      },
-      "percent": 60
+        "fr": "Courant",
+        "en": "Fluent"
+      }
     },
     {
       "name": {
@@ -228,10 +226,9 @@
         "en": "Arabic"
       },
       "level": {
-        "fr": "Natif",
+        "fr": "Langue maternelle",
         "en": "Native"
-      },
-      "percent": 100
+      }
     }
   ],
   "projects": [
@@ -281,9 +278,6 @@
         "Azure AD (SSO)",
         "Cheerio",
         "Docker",
-        "Kubernetes",
-        "ArgoCD",
-        "Kargo",
         "GitHub Actions",
         "SonarQube"
       ],

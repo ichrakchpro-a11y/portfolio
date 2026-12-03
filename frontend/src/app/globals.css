@@ -3,19 +3,18 @@
 @tailwind utilities;
 
 :root {
-  /* Bright office: cream walls, light oak, navy blazer, green plants. */
-  --bg: 247 242 235;
+  --bg: 245 242 235;
   --bg-raised: 255 252 247;
-  --ink: 28 36 62;
-  --muted: 112 102 92;
-  --border: 70 52 34;
-  --accent: 36 54 102;
+  --ink: 29 36 53;
+  --muted: 103 99 92;
+  --border: 77 65 51;
+  --accent: 137 95 59;
   --wood: 196 150 106;
   --leaf: 118 150 104;
 }
 
 .dark {
-  /* Same office after hours: navy night, warm lamp light. */
+  color-scheme: dark;
   --bg: 13 18 32;
   --bg-raised: 21 28 47;
   --ink: 243 236 226;
@@ -31,7 +30,7 @@
 }
 
 html {
-  color-scheme: light dark;
+  color-scheme: light;
   scroll-behavior: smooth;
 }
 

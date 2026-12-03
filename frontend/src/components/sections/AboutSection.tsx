@@ -39,22 +39,17 @@ export function AboutSection() {
 
           <div className="flex flex-col gap-6">
             <p className="font-mono text-xs uppercase tracking-[0.2em] text-muted">{t.about.languages}</p>
-            <RevealStagger className="flex flex-col gap-5" stagger={0.08}>
+            <RevealStagger className="flex flex-col" stagger={0.08}>
               {profile.languages.map((lang) => (
-                <motion.div key={lang.name.en} variants={revealItem} className="flex flex-col gap-2">
-                  <div className="flex items-baseline justify-between">
-                    <span className="text-sm font-medium text-ink">{lang.name[locale]}</span>
-                    <span className="font-mono text-xs text-muted">{lang.level[locale]}</span>
-                  </div>
-                  <div className="h-px w-full bg-border/10">
-                    <motion.div
-                      initial={{ width: 0 }}
-                      whileInView={{ width: `${lang.percent}%` }}
-                      viewport={{ once: true }}
-                      transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
-                      className="h-px bg-accent"
-                    />
-                  </div>
+                <motion.div
+                  key={lang.name.en}
+                  variants={revealItem}
+                  className="flex items-center justify-between gap-4 border-t border-border/10 py-4 first:border-t-0"
+                >
+                  <span className="text-sm font-medium text-ink">{lang.name[locale]}</span>
+                  <span className="rounded-full border border-accent/20 bg-accent/5 px-3 py-1 font-mono text-[10px] uppercase tracking-wide text-accent">
+                    {lang.level[locale]}
+                  </span>
                 </motion.div>
               ))}
             </RevealStagger>

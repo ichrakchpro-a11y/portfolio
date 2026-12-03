@@ -70,15 +70,17 @@ export function Hero() {
             )}
           </motion.p>
 
-          <motion.p
+          <motion.div
             custom={3}
             initial="hidden"
             animate="visible"
             variants={fadeUp}
-            className="max-w-lg text-base leading-relaxed text-muted"
+            className="max-w-lg space-y-3 text-base leading-relaxed text-muted"
           >
-            {profile.heroDescription[locale]}
-          </motion.p>
+            {profile.heroDescription[locale].split("\n\n").map((paragraph) => (
+              <p key={paragraph}>{paragraph}</p>
+            ))}
+          </motion.div>
 
           <motion.div custom={4} initial="hidden" animate="visible" variants={fadeUp} className="flex flex-wrap items-center gap-4 pt-2">
             <button
