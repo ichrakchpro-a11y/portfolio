@@ -1,8 +1,8 @@
 {
   "name": "Ichrak Chahbani",
   "title": {
-    "fr": "Développeuse Full-Stack JavaScript / TypeScript | React · Next.js · Node.js · NestJS",
-    "en": "Full-Stack JavaScript / TypeScript Developer | React · Next.js · Node.js · NestJS"
+    "fr": "Développeuse Full-Stack JavaScript / TypeScript | React · React Native · Next.js · Node.js · NestJS",
+    "en": "Full-Stack JavaScript / TypeScript Developer | React · React Native · Next.js · Node.js · NestJS"
   },
   "location": {
     "fr": "Djerba, Tunisie",
@@ -16,8 +16,8 @@
     "en": "/cv/CV_Ichrak_Chahbani_EN.pdf"
   },
   "heroDescription": {
-    "fr": "Développeuse Full-Stack JavaScript / TypeScript avec plus de 4 ans d’expérience, je conçois et développe des applications web modernes, de l’analyse des besoins à la mise en production.\n\nCurieuse et orientée solutions, j’aime relever des défis techniques, explorer de nouvelles technologies et exploiter le potentiel de l’intelligence artificielle pour améliorer les solutions que je développe.",
-    "en": "As a Full-Stack JavaScript / TypeScript developer with over 4 years of experience, I design and build modern web applications, from requirements analysis through to production deployment.\n\nCurious and solution-oriented, I enjoy taking on technical challenges, exploring new technologies, and leveraging the potential of artificial intelligence to improve the solutions I build."
+    "fr": "Développeuse Full-Stack JavaScript / TypeScript avec plus de 4 ans d’expérience, je conçois et développe des applications web et mobiles modernes, de l’analyse des besoins à la mise en production.\n\nCurieuse et orientée solutions, j’aime relever des défis techniques, explorer de nouvelles technologies et exploiter le potentiel de l’intelligence artificielle pour améliorer les solutions que je développe.",
+    "en": "As a Full-Stack JavaScript / TypeScript developer with over 4 years of experience, I design and build modern web and mobile applications, from requirements analysis through to production deployment.\n\nCurious and solution-oriented, I enjoy taking on technical challenges, exploring new technologies, and leveraging the potential of artificial intelligence to improve the solutions I build."
   },
   "bio": {
     "fr": "J’adopte une approche orientée solution : comprendre les enjeux métier, analyser les problématiques et concevoir des solutions fiables, maintenables et adaptées aux besoins. J’exploite également l’IA comme un véritable levier de productivité et d’innovation, de l’exploration au prototypage et à l’automatisation, tout en gardant une maîtrise rigoureuse des choix techniques et de la qualité des résultats.",
@@ -71,7 +71,8 @@
         "en": "Mobile"
       },
       "items": [
-        "React Native"
+        "React Native",
+        "Expo"
       ]
     },
     {
@@ -115,8 +116,8 @@
     {
       "company": "YZY Digital",
       "role": {
-        "fr": "Développeuse Web Full-Stack",
-        "en": "Full-Stack Web Developer"
+        "fr": "Développeuse Full-Stack",
+        "en": "Full-Stack Developer"
       },
       "period": {
         "fr": "Août 2022 — Novembre 2026",
@@ -146,8 +147,8 @@
         "en": "Full-stack architecture"
       },
       "description": {
-        "fr": "Applications de bout en bout : frontends React/Next.js, API NestJS et Node.js, monorepos Nx, modélisation des données MongoDB et MySQL.",
-        "en": "End-to-end applications: React/Next.js front ends, NestJS and Node.js APIs, Nx monorepos, MongoDB and MySQL data modelling."
+        "fr": "Applications web et mobiles de bout en bout : frontends React/Next.js, applications mobiles React Native/Expo, API NestJS et Node.js, monorepos Nx, modélisation des données MongoDB et MySQL.",
+        "en": "End-to-end web and mobile applications: React/Next.js front ends, React Native/Expo mobile apps, NestJS and Node.js APIs, Nx monorepos, MongoDB and MySQL data modelling."
       }
     },
     {
